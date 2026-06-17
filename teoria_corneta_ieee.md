@@ -188,7 +188,7 @@ Como líneas de investigación futuras se propone el desarrollo de un módulo de
 
 ## Agradecimientos
 
-El autor agradece a las organizaciones públicas y privadas chilenas que compartieron de forma anónima sus datos operacionales para el desarrollo de esta metodología.
+El autor agradece a José Miguel Miranda y Hugo Vicencio por su apoyo en el desarrollo de este trabajo, así como a las organizaciones públicas y privadas chilenas que compartieron de forma anónima sus datos operacionales para el desarrollo de esta metodología.
 
 ---
 
